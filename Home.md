@@ -4,11 +4,7 @@
 
 Everything is a driver
 
-## Rename interface to something else
-
-Interface is a weird term for what interfaces are right now. It does not interface with anything, it's a collection of attributes and other "interfaces" to group them together in an entity that share fonctionnality.
-
-Proposals: class (matches sysfs class system), container, struct, group, bloc, box
+## Rename interface to class
 
 ## Underscore driver
 
@@ -62,42 +58,36 @@ But this is going to be very error prone if the format is not exactly correct. T
 
 ```json
 {
-    "drivers": [
-        <DRIVER OBJECT>
-    ],
-    "info" = <any>
+    "drivers": {},
+    "info" = "anything"
 }
 ```
 
 #### Driver object
 
 ```json
-<driver_name>: {
-    "interfaces": [
-        <INTERFACE_OBJECT>
-    ],
-    "attributes": [
-        <ATTRIBUTE_OBJECT>
-    ],
+"driver_name": {
+    "interfaces": {},
+    "attributes": {},
     tags: [list_of_strings],
-    "info": <any>
+    "info": "anything"
 }
 ```
 
-#### Interface object
+#### Class object
 
-Interfaces can be nested
+Classes can be nested
 
 ```json
-<interface_name>: {
-    "interfaces": [
-        <INTERFACE_OBJECT>
+"class_name": {
+    "classes": [
+        ...
     ],
     "attributes": [
-        <ATTRIBUTE_OBJECT>
+        ...
     ],
     "tags": [list_of_strings],
-    "info": <any>
+    "info": ""
 }
 ```
 
@@ -110,10 +100,10 @@ The key difference is that a driver is a top-level topic, it's mandatory, and in
 #### Attribute object
 
 ```json
-<attribute_name>: {
-    "type": <type>,
-    "mode": <mode>,
-    "info": <any>
+"attribute_name": {
+    "type": "string",
+    "mode": "RO",
+    "info": ""
 }
 
 ```
