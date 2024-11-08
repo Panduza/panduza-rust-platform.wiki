@@ -59,7 +59,7 @@ But this is going to be very error prone if the format is not exactly correct. T
 ```json
 {
     "drivers": {},
-    "info" = "anything"
+    "info" = ""
 }
 ```
 
@@ -67,10 +67,10 @@ But this is going to be very error prone if the format is not exactly correct. T
 
 ```json
 "driver_name": {
-    "interfaces": {},
+    "classes": {},
     "attributes": {},
     tags: [list_of_strings],
-    "info": "anything"
+    "info": ""
 }
 ```
 
@@ -80,22 +80,18 @@ Classes can be nested
 
 ```json
 "class_name": {
-    "classes": [
-        ...
-    ],
-    "attributes": [
-        ...
-    ],
+    "classes": {}
+    "attributes": {},
     "tags": [list_of_strings],
     "info": ""
 }
 ```
 
-Note that the JSON object for interfaces is exactly the same than driver.
+Note that the JSON object for classes is exactly the same than driver.
 
-Makes sense, interfaces are optional "virtual" representation of data, but a driver is a none optional representation of data too.
+Makes sense, classes are optional "virtual" representation of data, but a driver is a none optional representation of data too.
 
-The key difference is that a driver is a top-level topic, it's mandatory, and interfaces cannot live on their own without a driver.
+The key difference is that a driver is a top-level topic, it's mandatory, and classes cannot live on their own without a driver.
 
 #### Attribute object
 
