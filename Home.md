@@ -59,7 +59,7 @@ But this is going to be very error prone if the format is not exactly correct. T
 ```json
 {
     "drivers": {},
-    "info" = ""
+    "info": ""
 }
 ```
 
@@ -69,7 +69,7 @@ But this is going to be very error prone if the format is not exactly correct. T
 "driver_name": {
     "classes": {},
     "attributes": {},
-    tags: [list_of_strings],
+    tags: ["list_of_strings"],
     "info": ""
 }
 ```
@@ -82,7 +82,7 @@ Classes can be nested
 "class_name": {
     "classes": {}
     "attributes": {},
-    "tags": [list_of_strings],
+    "tags": ["list_of_strings"],
     "info": ""
 }
 ```
