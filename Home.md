@@ -99,6 +99,7 @@ The key difference is that a driver is a top-level topic, it's mandatory, and cl
 "attribute_name": {
     "type": "string",
     "mode": "RO",
+    "options": {},
     "info": ""
 }
 
@@ -113,3 +114,22 @@ List of known types (number, string, bool, JSON object), with array variants.
 ##### Mode
 
 Either RW, RO, WO **from the client perspective**.
+
+##### Options
+
+- Options is... optionnal
+- Options can be any json data
+- Options data depends on "Type", each "Type" expect a specific data format on Options
+- So Options are not optionnal when the type requested it.
+
+`Type` == `enum`
+- Options => [ "val1", "val2", "val3" ]
+- a list of strings
+
+`Type` == `si`
+- Options => { "unit": "A", range: [0, 30] }
+- parameters of the si
+
+
+
+
