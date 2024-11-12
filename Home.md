@@ -116,10 +116,8 @@ Either RW, RO, WO **from the client perspective**.
 
 ##### Settings
 
-- Options is... optionnal
-- Options can be any json data
-- Options data depends on "Type", each "Type" expect a specific data format on Options
-- So Options are not optionnal when the type requested it.
+- Settings can be any json data
+- Settings data depends on "Type", each "Type" expect a specific data format on Options
 
 `Type` == `enum`
 - settings=> [ "val1", "val2", "val3" ]
@@ -135,14 +133,14 @@ Either RW, RO, WO **from the client perspective**.
 ```
 
 `Type` == `si`
-- Options => { "unit": "A", range: [0, 30] }
+- Options => { "unit": "A", "range": [0, 30] }
 - parameters of the si
 
 ```json
 "attribute_name": {
     "type": "si",
     "mode": "RO",
-    "settings": { "unit": "A", range: [0, 30] },
+    "settings": { "unit": "A", "range": [0, 30] },
     "info": ""
 }
 ```
