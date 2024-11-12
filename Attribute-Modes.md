@@ -3,7 +3,7 @@
 Alert management
 _/devices/{name} => topic = "",  alert = "" 
 
-Comment relier une alerte dans "_" avec un ID de requête
+How can we link alertes from "_" with a request ID
 
 
 
@@ -20,8 +20,7 @@ When /cmd request is sent on RW.
 Client must wait 1 condition:
 - message recieved on att
 
-si une erreur est apparue dans le driver, le driver renvoie la valeur précédente -> "celle qui est réellement effective"
-
+If the driver returned an error, the previous value is published in the attribute. This attribute always contains the effective value
 
 
 
